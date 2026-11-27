@@ -1,6 +1,6 @@
 # Salmonella Braenderup and melons, Germany 2021
 
-A worked example for [Fieldwork](https://github.com/digital-twin-ph/fieldwork): a case-control study with two
+A worked example for [Fieldwork](https://github.com/fieldwork-app/fieldwork): a case-control study with two
 control groups, built from an empty canvas.
 
 In spring 2021, 348 cases of *Salmonella* Braenderup (sequence type 22) were reported in 12 European countries
