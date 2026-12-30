@@ -97,11 +97,26 @@ Nordrhein-Westfalen 6, Niedersachsen 5, Bayern 5, Schleswig-Holstein 3, Hamburg 
 gives the 16 codes with each Land's ISO 3166-2 code and name, written for this example. The panel controls have no
 `bula`.
 
-## Notes
+## Notes and Writing towards
 
-The project carries five authored notes on the melons, in its Notes tab: three findings under Results (Galia melon
-against the matched panel controls; cantaloupe's single control and the other melons' none; the microbiology) and two
-limitations under Discussion (melons eaten together; crude ratios and many comparisons).
+The project targets **Full report, with a three-question summary** (`mmwr-report`) and **Publication** (`publication`),
+assembled on Fieldwork's live canvas.
+
+It carries **17 authored notes** across Introduction, Methods, Results, and Discussion:
+
+- **5 original notes** preserved verbatim on the melons: three findings under Results (Galia melon against the matched
+  panel controls; cantaloupe's single control and the other melons' none; the microbiology citing Łuczyńska et al. 2023)
+  and two limitations under Discussion (melons eaten together; crude ratios and many comparisons).
+- **12 illustrative draft notes** (explicitly marked *Draft for practitioner review*) completing the IMRaD outline across
+  all eight workflows: outbreak context and three linked study objectives under Introduction; data sources, data checks,
+  and case-control methods under Methods; four Results findings answering the three objectives (W1/W3 April vs. July
+  melons, W4 adjusted logistic regression, W5/W8 demographics and federal states, and W6/W7 34-fruit screen, Mantel–Haenszel
+  sex-stratified melon OR, and case-only shopping counts); and principal finding, methodological comparison with Łuczyńska
+  et al. (2023), and study/data scope limitations under Discussion.
+
+All written draft parts for both **Full report, with a three-question summary** (three-question Summary box, Abstract,
+and Public health implications) and **Publication** (Title, Affiliations/keywords, structured Abstract, Conclusions, and
+Data availability) are populated as illustrative drafts for practitioner review.
 
 ## What this does not establish
 
