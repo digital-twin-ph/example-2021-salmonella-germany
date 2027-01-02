@@ -99,10 +99,13 @@ gives the 16 codes with each Land's ISO 3166-2 code and name, written for this e
 
 ## Notes and Writing towards
 
-The project targets **Full report, with a three-question summary** (`mmwr-report`) and **Publication** (`publication`),
-assembled on Fieldwork's live canvas.
+The project targets **Full report, with a three-question summary** (`mmwr-report`), **Publication** (`publication`),
+and **Story Map** (`story-map`), assembled on Fieldwork's live canvas.
 
-It carries **17 authored notes** across Introduction, Methods, Results, and Discussion:
+It carries **17 authored notes** across Introduction, Methods, Results, and Discussion, plus a **6-chapter Story Map**
+backed by Germany's 16-Länder choropleth (`Where did the cases live?`, April classical controls, matched online panel
+controls, age- and sex-adjusted regression, July seasonal recall comparison, and sex-stratified Mantel–Haenszel melon
+analysis) with **3 Explore stops** highlighting melon co-consumption, control-group methodology, and study limits:
 
 - **5 original notes** preserved verbatim on the melons: three findings under Results (Galia melon against the matched
   panel controls; cantaloupe's single control and the other melons' none; the microbiology citing Łuczyńska et al. 2023)
